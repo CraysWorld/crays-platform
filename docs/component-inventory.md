@@ -16,10 +16,12 @@ CRAYS combines its own applications and business rules with specialist tools. Th
 | Relationships and professional work | Twenty CRM, CRAYS Pro, Property Intelligence and case/partner workflows |
 | Delivery and opening projects | Plane, work items, milestones, assignments and operational follow-up |
 | Documents and communication | Nextcloud files, Office, Calendar, Mail, Talk, Whiteboard and signature-related Documenso integration scope |
-| Social and place discovery | Nostr, Primal-derived applications, Blossom media, Explore, Postiz and Foursquare-only Spot development |
+| Social and place discovery | Nostr, Primal-derived applications, Explore, Stories/Olas, Reels/diVine, Blossom media, Postiz and Foursquare-only Spot development |
+| Private messaging, calls and relays | WhiteNoise, Marmot/MDK/MLS, Nospeak-referenced Nostr/WebRTC calling, nostr-tools, Applesauce, NDK and fiatjaf’s Khatru relay fleet |
 | Native and local connectivity | Separate iOS/Android/BLE projects and device-specific interfaces |
 | Evaluation and improvement | Hermes design, redacted trace evaluation and reviewed skill proposals; no inferred live learning authority |
-| Platform foundations | PostgreSQL, AWS RDS, object storage, Redis/Valkey, Temporal, Elasticsearch and application gateways |
+| Platform foundations | PostgreSQL, MariaDB-backed service families, AWS RDS/S3, MinIO, Redis/Valkey, Temporal, Elasticsearch, Caddy and application gateways |
+| Supporting security and delivery | ClamAV scanning service, Svix webhook service and OpenWearables worker/scheduler/monitoring processes |
 
 The Gym requirements also retain **OpenTrain, OpenBody, OpenSet, RepDB and Recipe1M+/Nutrition1M+** by name. OpenBody and OpenSet have concrete original package identities; OpenTrain remains an unresolved name. Current adoption is tracked separately rather than omitted or described as automatically working.
 
@@ -48,6 +50,44 @@ The read-only inventory covered EC2, RDS, ECS and Systems Manager in eu-central-
 | XL observer returned an explicit fixed-command restriction | XL was not fully inventoried. That restriction was preserved; no alternative identity or access path was attempted |
 
 These observations do not establish database contents, every logical schema, every AWS region/account or the absence of remaining Neon dependencies. A service marked running has not thereby passed login, rights, save/read/reload, booking, payment, privacy or recovery acceptance.
+
+## Supporting tools that the short product table does not enumerate
+
+| Component | Purpose | Evidence and scope |
+| --- | --- | --- |
+| **Auth0** | Shared sign-in and application-session integration | Declared web SDK and existing identity contracts; no new login acceptance performed. |
+| **Caddy** | Edge/proxy and transport routing | Existing AWS edge container observed. |
+| **ClamAV** | Malware-scanning service | `crays-b193-clamav` observed running on XXL on 28 November; no scan or document inspection executed. |
+| **Documenso** | Signature requests and signature lifecycle | Documented integration scope and source contracts; this check does not establish a running independent Documenso service. |
+| **Elasticsearch** | Search/index infrastructure for the delivery stack | Existing AWS service process observed. |
+| **MinIO** | Object storage used by the Plane service family | Existing AWS Plane MinIO container observed. |
+| **Nextcloud Office, Talk, Whiteboard and recording backend** | Document editing, calls, collaborative boards and recording support | Separate AWS service processes observed; their individual customer journeys remain separately qualified. The wider sources also reference Collabora/CODE. |
+| **PostgreSQL and Redis/Valkey** | Persistent application data, caching and queues | Existing AWS and XXL service processes; each application retains its data/rights boundary. |
+| **Stripe** | Payment, refund and split-related integration contracts | Existing commerce/finance source scope; a SaaS/API integration, not a self-hosted installed Stripe server or proof of completed payments. |
+| **Svix** | Webhook delivery supporting OpenWearables | Existing `crays-b101-openwearables-svix` container observed on XXL. |
+| **Temporal** | Durable workflow execution in the delivery stack | Existing AWS Temporal service process observed. |
+| **Worker, beat and Flower components** | Background work, scheduling and monitoring in OpenWearables | Existing XXL processes observed with the OpenWearables stack. |
+
+## Application libraries and engineering tools
+
+These names come from the published [web package manifest](../apps/web/package.json) and [Personal package manifest](../apps/personal/source/package.json), plus the linked messaging source. They identify declared dependencies and source imports. They do not, by themselves, certify the package versions loaded by every running application. Transitive dependencies and complete licence notices belong with each component's original package/lock records.
+
+| Layer | Named libraries and tools |
+| --- | --- |
+| Application and UI | **React, React DOM, Next.js, Vite, TypeScript**, Tailwind CSS, Radix UI, Refine, TanStack Query/Table, React Hook Form, dnd-kit, FullCalendar, Motion and use-gesture |
+| API, validation and data | **GraphQL, GraphQL Yoga**, persisted-operations plugin, **Drizzle ORM/Kit, pg, Zod**, Auth0 Next.js SDK and noble/curves |
+| Messaging and relays | **Applesauce, Khatru, Marmot/MDK, NDK, nostr-tools**, WebRTC and bbolt/BoltDB; see the [communication component map](services/network.md) for exact roles and reference/adoption boundaries |
+| Documents, media and small utilities | **pdf-lib/fontkit**, QRCode, jsQR, fflate, React Markdown/remark-gfm, chess.js, clsx, class-variance-authority and tailwind-merge |
+| Icons and fonts | **Lucide, Phosphor Icons**, Radix Icons and the Roboto font package; Phosphor Icons is distinct from the Nostr Phosphor reference |
+| Development and verification | **Playwright, axe-core, Storybook, ESLint**, framework build tools and TypeScript checks |
+
+The Gym packages and datasets **OpenBody, OpenSet, RepDB, wger, OpenWearables, Nutrition1M+ and Recipe1M+** are described in the [Gym guide](services/gym-training-health.md). **OpenTrain** remains an unresolved name in the retained requirements.
+
+## Communication and media references
+
+The [network guide](services/network.md) now names the concrete missing components: **WhiteNoise**, **Marmot/MDK/MLS**, **Nospeak** call signaling, **Olas** Stories, **diVine** Reels, **Khatru** relays and **Blossom** media. It also explains the supporting SDKs. Olas and diVine are pinned application references; Nospeak supplies a reviewed signaling reference in CRAYS source. None should be described as a complete foreign application installed into CRAYS solely from that relationship.
+
+**0xchat, Iris, Bitchat, Phosphor and Nostube** remain documented comparison/reference entries. They are not silently promoted to installed services. Likewise, the presence of a project in the wider Nostr research atlas is not installation evidence. The full XL and Windows source reconciliation remains open.
 
 ## Source references
 
