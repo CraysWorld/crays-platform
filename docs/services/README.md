@@ -30,7 +30,7 @@ Plane has one home in this service guide. It is part of the platform's project-w
 | Area | What the source covers | Developer entry |
 | --- | --- | --- |
 | [Identity and member access](identity.md) | Auth0 integration, session mapping and member access contracts | [Auth/session mapping](../../apps/web/src/lib/auth-session-mapping.ts), [member auth contract](../../apps/web/src/lib/clubs/member-auth-contract.ts) |
-| [Nostr identity and browser sessions](network.md) | Nostr identity, signature and browser-session boundaries | [Identity](../../apps/web/src/lib/nostr-identity.ts), [signatures](../../apps/web/src/lib/nostr-signature.ts), [browser session](../../apps/web/src/lib/nostr-browser-session.ts) |
+| [Messaging, calls, Stories, Reels and relays](network.md) | WhiteNoise/Marmot/MDK, Nospeak-referenced WebRTC calling, Olas, diVine, Khatru, Blossom and client SDK boundaries | [Identity](../../apps/web/src/lib/nostr-identity.ts), [signatures](../../apps/web/src/lib/nostr-signature.ts), [browser session](../../apps/web/src/lib/nostr-browser-session.ts) |
 | Native applications | Separate native iOS, Android and BLE projects, with their own source and integration histories | [Mobile project guide](https://github.com/CraysWorld/.github/blob/main/docs/repositories.md#mobile-applications) and [native version map](https://github.com/CraysWorld/.github/blob/main/docs/native-source-map.md) |
 | [Social publishing and delivery](delivery-and-social.md) | Captured Postiz frontend qualification and delivery operating programs | [Postiz source guide](../../operations/delivery/postiz/README.md); the full provider application is a separate source scope |
 
@@ -39,7 +39,7 @@ Plane has one home in this service guide. It is part of the platform's project-w
 - [Chuck, OpenClaw and skills](agents-and-skills.md): agent foundation, CRAYS tool contracts, context, workflows, memory and evaluation.
 - [Gym training and health](gym-training-health.md): TRAIN, wger, OpenWearables, original wearable imports, nutrition/recipes, coaching and studio journeys.
 - [Buzz and programmes](buzz.md): event, session, schedule, speaker and participation integration.
-- [Component inventory](../component-inventory.md): the wider product map and bounded AWS observations, including Twenty, collaboration and platform services.
+- [Component inventory](../component-inventory.md): the wider product map, supporting services and application libraries, including Twenty, ClamAV, Svix, MinIO, Temporal and Elasticsearch.
 
 ## How the pieces work together
 
