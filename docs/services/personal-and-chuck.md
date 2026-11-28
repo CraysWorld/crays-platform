@@ -2,6 +2,16 @@
 
 Personal is CRAYS's application workspace for personal tools and interactions. Chuck is the personal-intelligence integration spanning the application, agent, broker, tools and workflows. Reading these as separate layers makes it easier to contribute to one area without assuming that a frontend screen contains the entire agent system.
 
+## The experience being developed
+
+The [Agentic Life product vision](../product-vision.md) describes assistance that follows a real task: understand an intention, find relevant options, prepare an action, obtain the necessary approval and track its outcome.
+
+Conversation is intended to work alongside useful visual views—people, maps, offers, training plans and records. A member should be able to continue the same task across those views. A suggestion, an approved action and a confirmed result remain distinct.
+
+The wider scope includes purpose-based introductions for Socializing, Business and Dating, separate private conversations, and support before and after a visit. Agent participation in private conversations is invitation-based; saved preferences and information sharing stay under the person's control. These are product requirements, not a statement that every flow is available in the current release.
+
+## Implementation layers
+
 The original owner-consumer is the separate server-side bridge between Core and the existing SDK gateway. Its code checks the existing owner and conversation scope, reads pending text-message receipts from the Core outbox, creates durable attempts, and reconciles correlated gateway/history results into Core observations and canonical responses. The web bundle does not start this process. The consumer loads its gateway client from an external OpenClaw SDK; the [separately captured OpenClaw components](../../third-party/personal-agent-materializer/README.md) explain that upstream layer.
 
 ## Follow the implementation
