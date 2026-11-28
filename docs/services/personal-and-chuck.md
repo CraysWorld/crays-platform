@@ -10,6 +10,8 @@ Conversation is intended to work alongside useful visual views—people, maps, o
 
 The wider scope includes purpose-based introductions for Socializing, Business and Dating, separate private conversations, and support before and after a visit. Agent participation in private conversations is invitation-based; saved preferences and information sharing stay under the person's control. These are product requirements, not a statement that every flow is available in the current release.
 
+[Chuck, OpenClaw and skills](agents-and-skills.md) explains the wider agent foundation, CRAYS tool contracts, memory, channels and evaluation direction.
+
 ## Implementation layers
 
 The original owner-consumer is the separate server-side bridge between Core and the existing SDK gateway. Its code checks the existing owner and conversation scope, reads pending text-message receipts from the Core outbox, creates durable attempts, and reconciles correlated gateway/history results into Core observations and canonical responses. The web bundle does not start this process. The consumer loads its gateway client from an external OpenClaw SDK; the [separately captured OpenClaw components](../../third-party/personal-agent-materializer/README.md) explain that upstream layer.

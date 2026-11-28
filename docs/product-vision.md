@@ -31,6 +31,22 @@ The difference between a suggestion and an action should remain visible. A prepa
 
 [Explore Personal and Chuck](services/personal-and-chuck.md)
 
+## The implementation behind Chuck
+
+**OpenClaw** is the agent foundation within this work. CRAYS connects it to approved skills, Core identity and business context, broker/workflows and the specialist systems that perform the actual task. Web and native interfaces, memory controls and communication channels are separate parts of that implementation.
+
+**Hermes** describes the separate evaluation and improvement-lab direction: permitted redacted outcomes can inform reviewed skill proposals. It does not imply an installed live-learning service.
+
+[Chuck, OpenClaw and skills](services/agents-and-skills.md)
+
+## Training, health and nutrition have their own depth
+
+Gym includes plans and live workouts, history and progression, coaching, habits, challenges, learning, private reports and the studio working day. Its source and requirements connect **TRAIN, wger, OpenWearables, Apple Health and other wearable sources**, exercise/media material and recipe/nutrition corpus work.
+
+The retained register also names **OpenTrain, OpenBody, OpenSet and RepDB**. Those names need their exact source and adoption records; they must not disappear from the product explanation or imply automatic current availability. Nutrition and recipe images retain their own provenance and publication rights.
+
+[Gym tools and journeys](services/gym-training-health.md)
+
 ## Connections begin with a purpose
 
 The planned Connections experience distinguishes three purposes:
@@ -70,6 +86,12 @@ An order should remain understandable after checkout. A customer may need its re
 The longer-term product scope also includes loyalty benefits, guest passes, vouchers and company-funded allowances. Each needs a clear issuer, recipient, purpose, limit and validity period. A membership right, a voucher balance and money are different things.
 
 Conventional payments and possible additional wallet or Bitcoin/Lightning options are distinct development topics. Mentioning them in the vision does not make them available payment methods.
+
+## Programmes and events connect planning to participation
+
+**Buzz** belongs to the event-management integration: schedules, speakers, tickets and check-in capabilities connect to CRAYS's programme, event and session context. Vendure handles commerce, the designated booking system owns capacity, ERPNext receives finance consequences and Plane supports production follow-up.
+
+[Programmes and Buzz](services/buzz.md)
 
 ## Operators need an equally connected working day
 

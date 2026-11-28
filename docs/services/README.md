@@ -34,6 +34,13 @@ Plane has one home in this service guide. It is part of the platform's project-w
 | Native applications | Separate native iOS, Android and BLE projects, with their own source and integration histories | [Mobile project guide](https://github.com/CraysWorld/.github/blob/main/docs/repositories.md#mobile-applications) and [native version map](https://github.com/CraysWorld/.github/blob/main/docs/native-source-map.md) |
 | [Social publishing and delivery](delivery-and-social.md) | Captured Postiz frontend qualification and delivery operating programs | [Postiz source guide](../../operations/delivery/postiz/README.md); the full provider application is a separate source scope |
 
+## More of the core product
+
+- [Chuck, OpenClaw and skills](agents-and-skills.md): agent foundation, CRAYS tool contracts, context, workflows, memory and evaluation.
+- [Gym training and health](gym-training-health.md): TRAIN, wger, OpenWearables, original wearable imports, nutrition/recipes, coaching and studio journeys.
+- [Buzz and programmes](buzz.md): event, session, schedule, speaker and participation integration.
+- [Component inventory](../component-inventory.md): the wider product map and bounded AWS observations, including Twenty, collaboration and platform services.
+
 ## How the pieces work together
 
 The browser talks to a CRAYS application boundary rather than directly owning provider authority. CRAYS contracts validate scope, describe commands and retain correlation between the originating business event and the provider's response.

@@ -37,6 +37,10 @@ The [architecture guide](docs/architecture.md) explains these relationships. Ind
 | Personal interfaces and tools | [Personal frontend](apps/personal/README.md) |
 | Member and Club browser interfaces | [Club/Member module](modules/club-member/README.md) |
 | Membership and sign-in | [Identity guide](docs/services/identity.md) |
+| Training, nutrition, wearable data and studio operations | [Gym tools and journeys](docs/services/gym-training-health.md) |
+| Chuck, OpenClaw, skills and governed assistance | [Agents and skills](docs/services/agents-and-skills.md) |
+| Programmes, events, sessions and speakers | [Buzz and Events](docs/services/buzz.md) |
+| Product and tool coverage, including AWS observations | [Component inventory](docs/component-inventory.md) |
 | Carts, orders and commerce | [Vendure and commerce](docs/services/commerce.md) |
 | Hotel and accommodation content | [Qlo hospitality](docs/services/qlo.md) |
 | Finance and business administration | [Frappe / ERPNext](docs/services/frappe.md) |
