@@ -10,9 +10,19 @@ CRAYS is building the software connecting members, guests and venue operators ac
 
 **Work** connects operational workflows to systems such as ERPNext, Plane, Qlo and commerce providers. Work captures and runtime revisions are source versions of this area, rather than separate products.
 
-## AWS architecture: APIs, Core/BCC and independent services
+## The terms used in this guide
 
-**Current hosting: AWS.** The following views describe the agreed responsibilities in the AWS operating model. Hosting completion does not establish completed provider connections or customer acceptance. Core/BCC is the shared layer for identity, accounts, authorization and business rules. Application-specific backends-for-frontends (BFFs) have a separate role.
+- **Core/BCC** holds the account and business rules: who is acting, which organization or property is involved, and what the person may do.
+- **GraphQL** is an interface through which an application requests or changes information.
+- **Adapter** means the CRAYS code that translates an application request into an operation for a service such as Vendure or Nextcloud.
+- **Backend-for-frontend (BFF)** is server code that prepares requests and responses for a particular application.
+- **Provider** means the system responsible for a service, such as commerce, files or accounting.
+
+The shared account-based experiences use [one Member sign-in](https://member.crays.world). Signing in identifies the person; membership and business roles determine which information and operations are available.
+
+## Applications, Core/BCC and independent services
+
+The following views explain how an application request reaches the responsible service. Core/BCC supplies identity, account and permission rules. Application-specific server code and adapters connect the request to that service.
 
 ### Access and business authority
 
@@ -82,7 +92,7 @@ flowchart LR
     class Core,Files crays;
 ~~~
 
-Amazon RDS is the Core PostgreSQL store; Neon references in earlier captures describe the previous environment. It does not replace GraphQL or require every service to use PostgreSQL. Service-specific MySQL/MariaDB remains appropriate where required. S3 has an additional file/object-storage role, without implying that every Nextcloud file or provider database has moved there. These diagrams define boundaries; exact selected versions, source recovery and product acceptance still need their own evidence.
+The AWS data architecture assigns Core's PostgreSQL storage to Amazon RDS and object storage to Amazon S3. Individual services may use PostgreSQL, MySQL/MariaDB or their own file services. GraphQL is the application interface above those storage systems. This diagram explains their roles; it does not establish that every historical Neon database or branch has been migrated. Migration verification belongs in the [Neon-to-RDS records](../operations/neon-rds/README.md).
 
 ## Connections between the layers
 
