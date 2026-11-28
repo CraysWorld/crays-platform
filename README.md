@@ -4,7 +4,13 @@
 
 CRAYS develops applications for individuals, members, guests and the teams running community and hospitality projects. This repository brings together shared application code and the integrations behind documents, commerce, stays, finance and project work.
 
-[Find a component](#find-a-component) · [Service guides](docs/services/README.md) · [Architecture](docs/architecture.md) · [Contributing](CONTRIBUTING.md)
+[Product vision](docs/product-vision.md) · [Find a component](#find-a-component) · [Service guides](docs/services/README.md) · [Architecture](docs/architecture.md) · [Contributing](CONTRIBUTING.md)
+
+## The businesses and the applications
+
+**Clubs, Gym, Coffee and Shop/Retail** are the four customer businesses. Personal, Member and Work are the application areas connecting their customer and operator journeys.
+
+The [Agentic Life product vision](docs/product-vision.md) explains how Chuck assistance, purpose-based introductions, places and services are intended to work together. It also describes the wider journey from property assessment to opening a location.
 
 ## The product areas
 
