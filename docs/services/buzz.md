@@ -26,6 +26,6 @@ A programme, a dated event, a session and a sellable offer are related records r
 
 Buzz belongs in the Events integration, alongside its programme and property access rules. The provider model by itself does not prove tenant isolation or a successful member booking.
 
-The original source records include native Buzz model/port work. The 28 November AWS inventory shows the Frappe web, worker, scheduler, frontend and realtime service family; it does not independently verify the installed app list or all Buzz user journeys. Those claims remain with the exact Events/native acceptance records.
+The original source records include native Buzz model/port work. The 28 November XXL check directly confirms a running Buzz/Frappe Events stack: web, frontend, realtime and worker, with supporting database/cache/queue services. The 28 November AWS inventory shows the Frappe web, worker, scheduler, frontend and realtime service family; it does not independently verify the installed app list or all Buzz user journeys. Those claims remain with the exact Events/native acceptance records.
 
 [Service map](README.md) · [ERPNext](frappe.md) · [Commerce](commerce.md) · [Component inventory](../component-inventory.md)

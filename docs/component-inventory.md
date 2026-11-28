@@ -21,11 +21,11 @@ CRAYS combines its own applications and business rules with specialist tools. Th
 | Evaluation and improvement | Hermes design, redacted trace evaluation and reviewed skill proposals; no inferred live learning authority |
 | Platform foundations | PostgreSQL, AWS RDS, object storage, Redis/Valkey, Temporal, Elasticsearch and application gateways |
 
-The Gym requirements also retain **OpenTrain, OpenBody, OpenSet, RepDB and Recipe1M+/Nutrition1M+** by name. Their exact provider/source identities and current adoption must be reconciled, rather than omitted or described as automatically working.
+The Gym requirements also retain **OpenTrain, OpenBody, OpenSet, RepDB and Recipe1M+/Nutrition1M+** by name. OpenBody and OpenSet have concrete original package identities; OpenTrain remains an unresolved name. Current adoption is tracked separately rather than omitted or described as automatically working.
 
-## AWS observation: 28 November 2026
+## AWS and XXL observation: 28 November 2026
 
-The read-only inventory covered EC2, RDS, ECS and Systems Manager in eu-central-1 and eu-central-2, plus named containers/images on the Systems Manager-managed application host in eu-central-2. It read no credentials, environment variables or customer records.
+The read-only inventory covered EC2, RDS, ECS and Systems Manager in eu-central-1 and eu-central-2; Amplify, Lambda, CodeCommit and ECR were also checked in the relevant regions and us-east-1. It included named containers on the AWS application host and XXL. It read no credentials, environment variables or customer records. The AWS host returned 95 running containers; XXL returned 27. Counts include transport and development processes, not 122 independent products.
 
 | Observation | What it establishes |
 | --- | --- |
@@ -41,7 +41,11 @@ The read-only inventory covered EC2, RDS, ECS and Systems Manager in eu-central-
 | Postiz application/orchestrator and Temporal/Elasticsearch running | Publishing and workflow service processes present |
 | Gym Core/TRAIN databases and TLS routes running | Gym data/transport foundations present; not authenticated training acceptance |
 | Member, Personal and Work database containers and shared application/transport containers present | Multiple application/data boundaries coexist on AWS |
-| No matching wger, OpenWearables, OpenTrain, OpenClaw, Hermes or Documenso container/image name returned by the focused host inventory | Current independent services with those names are not established on that host; embedded components, stored source and other placements remain separate questions |
+| OpenWearables API, frontend, worker, beat, Flower, Svix, PostgreSQL and Redis running on XXL | A current installed stack is directly observed on XXL; its absence from the AWS host's container names is not absence of the product |
+| Buzz/Frappe event web, frontend, realtime and worker running on XXL | An Events development stack is directly observed, distinct from the AWS Frappe service family |
+| Original wger, OpenBody, OpenSet and RepDB package/source records | Adopted components exist; source identity and historical install records must be joined to current placement rather than inferred from a container name |
+| Two Amplify apps in Frankfurt, one CodeCommit repository and 25 ECR repositories in Zurich | Hosting, source and image records exist in different AWS services; an image repository is not a current preferred-source GitHub checkpoint |
+| XL observer returned an explicit fixed-command restriction | XL was not fully inventoried. That restriction was preserved; no alternative identity or access path was attempted |
 
 These observations do not establish database contents, every logical schema, every AWS region/account or the absence of remaining Neon dependencies. A service marked running has not thereby passed login, rights, save/read/reload, booking, payment, privacy or recovery acceptance.
 

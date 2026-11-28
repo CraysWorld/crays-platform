@@ -13,16 +13,24 @@ The wider Gym scope includes classes and bookings, challenges, habits, learning,
 | Component or source | Role in the Gym programme |
 | --- | --- |
 | **CRAYS TRAIN** | Member training profiles, plans, workout sessions, history, progression and trainer proposals. TRAIN has its own data boundary; it is not another sign-in. |
-| **wger** | Exercise and food/nutrition integration, including source attribution, units and media qualification. Its data and permissions remain distinct from CRAYS member records. |
-| **OpenWearables** | Wearable-provider integration and health-data ingestion, with connection, consent, import and withdrawal boundaries. |
+| **wger** | Adopted source identity `wger-2.5-train`: exercise/media import and food/nutrition integration. Historical provider and gateway installations are documented; current AWS service placement is a separate mapping. |
+| **OpenWearables** | Installed wearable/health-data platform. The retained pin records package `open-wearables` 0.7.0, commit `c79410a1f3f9906b55e1ab436c5bff4a42468d03`; the current XXL inventory confirms API, frontend, worker, beat, Flower, Svix, PostgreSQL and Redis running. |
 | **Apple Health and other wearable connections** | Original device/provider imports and observations. Apple import includes resumable uploads and receipts; a connection card alone does not establish a working import. |
-| **OpenTrain, OpenBody and OpenSet** | Named entries in the retained Gym provider/requirements register. Their exact package identity, CRAYS integration role and current AWS installation need reconciliation before presenting them as available services. They must not be silently omitted or treated as aliases for TRAIN. |
+| **OpenBody** | Adopted exercise-identity/ontology interchange component `@openbody/openbody-ts` 0.3.1, source identity `openbody-registry`. It is not an exercise-video catalogue. |
+| **OpenSet** | Installed dependency `@diby/openset-validator` 1.1.2 for workout interchange validation. CRAYS retains plan authority. |
+| **OpenTrain — name unresolved** | Retained user reference to an additional training tool. The source reconciliation explicitly does not identify it as OpenBody, OpenSet or CRAYS TRAIN. |
 | **RepDB** | Retained exercise/media material and mappings, subject to the actual source and publication rights. |
 | **Recipe1M+ / Nutrition1M+ programme** | Recipe and nutrition corpus work, ingredient/food matching, portions and images. Dataset possession does not grant publication rights. |
 | **Vendure** | The Gym shop's products, cart and commerce orders. Membership, physical access and private health data have separate authority. |
 | **Chuck / OpenClaw skills** | Assistance with permitted training and everyday tasks, through approved CRAYS operations and the member's choices. |
 
 The original provider catalogue distinguishes Apple/Samsung SDK imports from OAuth connections. Provider names or an SDK count must not imply that every connection is currently enabled. Unavailable measurements remain unavailable rather than becoming zero or an invented recovery score.
+
+## Nutrition1M+ and Recipe1M+
+
+The nutrition programme connects food records, units and nutrient positions with diary entries, meal planning, portions and shopping/preparation context. The recipe programme connects ingredients, quantities, preparation instructions, nutrition matches and images. Recipe1M+ and Nutrition1M+ are substantial named data/integration scopes, not incidental fitness-page content.
+
+The September master document reports 1,029,720 recipes, 13,735,679 image references and a signed wger inventory of 3,058,090 foods and 598,480 units. Those are historical source-reported counts rather than a fresh inventory of current AWS storage. The original sixteen-position nutrient contract, missing-value handling, provenance and commercial corpus/image rights remain important to publication.
 
 ## What CRAYS adds
 
@@ -34,6 +42,6 @@ A health record shared with a trainer is not automatically available to an emplo
 
 The September master document describes substantial developed Gym software, including isolated import, reporting, privacy and recovery work. Those historical results do not certify the current deployed composition.
 
-The 28 November AWS inventory confirms running Gym Core/TRAIN PostgreSQL containers and their TLS routes on the inspected application host. It does not establish a running wger, OpenWearables or OpenTrain container there. Current authenticated member journeys, provider adoption and media/corpus rights retain their separate open checks.
+The 28 November cross-host check confirms OpenWearables running on XXL, and Gym Core/TRAIN PostgreSQL containers and TLS routes on AWS. The original package/install records also establish wger, OpenBody, OpenSet and RepDB work. Their current AWS adoption must be mapped from those originals; a missing named container on one AWS host does not establish a missing installation. Current authenticated member journeys and media/corpus rights remain separate checks.
 
 [Component inventory and evidence](../component-inventory.md) · [Product vision](../product-vision.md) · [Gym repository](https://github.com/CraysWorld/crays-gym) · [Services](README.md)
