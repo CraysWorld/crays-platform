@@ -14,7 +14,7 @@ The wider Gym scope includes classes and bookings, challenges, habits, learning,
 | --- | --- |
 | **CRAYS TRAIN** | Member training profiles, plans, workout sessions, history, progression and trainer proposals. TRAIN has its own data boundary; it is not another sign-in. |
 | **wger** | Adopted source identity `wger-2.5-train`: exercise/media import and food/nutrition integration. Historical provider and gateway installations are documented; current AWS service placement is a separate mapping. |
-| **OpenWearables** | Installed wearable/health-data platform. The retained pin records package `open-wearables` 0.7.0, commit `c79410a1f3f9906b55e1ab436c5bff4a42468d03`; the current XXL inventory confirms API, frontend, worker, beat, Flower, Svix, PostgreSQL and Redis running. |
+| **OpenWearables** | Installed wearable/health-data platform. Direct package reads in the running XXL API and frontend both confirm version **0.7.0**. The retained historical source pin is `c79410a1f3f9906b55e1ab436c5bff4a42468d03`; the current inventory confirms API, frontend, worker, beat, Flower, Svix, PostgreSQL and Redis running. |
 | **Apple Health and other wearable connections** | Original device/provider imports and observations. Apple import includes resumable uploads and receipts; a connection card alone does not establish a working import. |
 | **OpenBody** | Adopted exercise-identity/ontology interchange component `@openbody/openbody-ts` 0.3.1, source identity `openbody-registry`. It is not an exercise-video catalogue. |
 | **OpenSet** | Installed dependency `@diby/openset-validator` 1.1.2 for workout interchange validation. CRAYS retains plan authority. |
