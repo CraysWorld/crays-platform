@@ -1,63 +1,63 @@
 # CRAYS Platform
 
-### Software connecting CRAYS members, guests and venue operators.
+### The software connecting CRAYS people, places and operations.
 
-CRAYS connects community and hospitality projects with the digital tools behind them: member access, personal experiences, venue services and operator workflows. This repository contains the CRAYS web applications, integration contracts and services connecting those experiences to files, finance, projects, hospitality and commerce.
+CRAYS develops applications for individuals, members, guests and the teams running community and hospitality projects. This repository brings together shared application code and the integrations behind documents, commerce, stays, finance and project work.
 
-We want developers to understand both sides of that work: the experience for a member or guest, and the systems an operator needs to run it.
+[Find a component](#find-a-component) · [Service guides](docs/services/README.md) · [Architecture](docs/architecture.md) · [Contributing](CONTRIBUTING.md)
 
-**[Explore services](docs/services/README.md) · [Architecture](docs/architecture.md) · [Start contributing](CONTRIBUTING.md) · [All CRAYS projects](https://github.com/CraysWorld/.github/blob/main/docs/repositories.md)**
+## The product areas
 
-## What we are building
+- **Personal** connects places, conversations, training and personal tools, including Chuck assistance.
+- **Member** brings together membership, club and gym experiences, activities, services and documents.
+- **Work** supports the teams handling projects, hospitality, finance and day-to-day operations.
+- **Pro** introduces business concepts and partnerships through its [separate website repository](https://github.com/CraysWorld/crays-pro).
 
-**Personal** brings together the individual's frontend experiences. **Member** handles membership, account boundaries and provider-backed activities. **Work** connects operational workflows to established business systems. They have distinct responsibilities and source views; Work runtime version numbers are not additional products.
+The shared account-based experiences use [one Member sign-in](https://member.crays.world). A person's role determines which member, company or property information they can access.
 
-We develop the CRAYS-specific applications and connections while retaining the identities and original licenses of the systems they connect to.
+## A connected workflow
+
+An activity offered by a club touches several parts of the system. The member-facing application presents the offer and booking journey. The commerce integration handles the order. Business integrations carry the relevant result into accounting or follow-up tasks.
+
+CRAYS implements the application experience and the connections between these systems. Each service keeps responsibility for its own records: an order, a booking, an accounting entry and a project task are related records with different purposes.
+
+The [architecture guide](docs/architecture.md) explains these relationships. Individual service guides describe their implementation and development scope.
 
 ## Find a component
 
-| Area | Purpose and developer entry point |
+| What you want to work on | Where to start |
 | --- | --- |
-| Files and collaboration | [Nextcloud](docs/services/nextcloud.md): member documents, access boundaries and collaboration reconciliation. |
-| Finance and ERP | [Frappe / ERPNext](docs/services/frappe.md): commerce-to-ERP mapping and company-scoped workflows. |
-| Projects | [Plane](docs/services/plane.md): the canonical project/work-item integration within Work. |
-| Hospitality | [Qlo](docs/services/qlo.md): gateway contracts and accommodation-operation integrations. |
-| Commerce, identity and more | [All platform service areas](docs/services/README.md): Vendure, account contracts, Personal/Chuck, Gym, Nostr and delivery tooling. |
-| Shared web experience | [apps/web](apps/web/README.md): Next.js application and named Club/Member source compositions. |
-| Personal frontend | [apps/personal](apps/personal/README.md): React/Vite source and captured Personal views. |
-| Browser module | [modules/club-member](modules/club-member/README.md): separately built Club/Member client. |
+| Shared web pages, account routes and application APIs | [Web application](apps/web/README.md) |
+| Personal interfaces and tools | [Personal frontend](apps/personal/README.md) |
+| Member and Club browser interfaces | [Club/Member module](modules/club-member/README.md) |
+| Membership and sign-in | [Identity guide](docs/services/identity.md) |
+| Carts, orders and commerce | [Vendure and commerce](docs/services/commerce.md) |
+| Hotel and accommodation content | [Qlo hospitality](docs/services/qlo.md) |
+| Finance and business administration | [Frappe / ERPNext](docs/services/frappe.md) |
+| Projects and operational tasks | [Plane](docs/services/plane.md) |
+| Documents and collaboration | [Nextcloud](docs/services/nextcloud.md) |
+| Chuck and personal assistance | [Personal and Chuck](docs/services/personal-and-chuck.md) |
+| Social communication and native connectivity | [Network guide](docs/services/network.md) |
+| Social publishing | [Delivery and Postiz](docs/services/delivery-and-social.md) |
 
-The service guides explain user purpose, upstream responsibilities, CRAYS implementation, code entry points and concrete ways to contribute. Their status sections distinguish available source from integrations still being completed.
+Independent websites and native apps have their own repositories. Use the [CRAYS repository guide](https://github.com/CraysWorld/.github/blob/main/docs/repositories.md) to find them.
 
-## How the pieces connect
+## How to read the code
 
-Applications call CRAYS account, permission and provider contracts. Adapters connect those contracts to the appropriate service; provider credentials, document ownership, company scopes and webhook authority remain separate.
-
-The [architecture guide](docs/architecture.md) includes a component diagram and the source responsibilities behind these connections.
-
-## Build with us
-
-We welcome focused improvements to integration behavior, accessible interfaces, tests and developer documentation. Useful starting areas include document access, company-scope handling, project webhooks, hospitality request validation and synthetic account-boundary tests.
-
-**Try a small local check:** the [Qlo projection-test walkthrough](docs/services/qlo.md#first-local-check-the-two-projection-tests) exercises two local modules with synthetic fixtures. Start there if you want a focused change without provider credentials; the [first contribution exercise](CONTRIBUTING.md#a-small-first-test) shows a concrete invalid-input case to add.
-
-Read [Contributing](CONTRIBUTING.md) to choose a component, find its real setup requirements and propose a reviewable change. There is no single install/start command for every application and provider in this repository.
-
-## Repository guide
-
-| Path | Contents |
+| Directory | Contents |
 | --- | --- |
-| [apps/](apps) | Web and Personal application sources. |
-| [modules/](modules) | Independently built browser modules. |
-| [services/](services) | Gateway, BFF and runtime implementations. |
-| [docs/services/](docs/services/README.md) | Canonical service hub and integration guides. |
-| [operations/](operations/README.md) | Original build, migration and operating-program source. |
-| [docs/source-index.json](docs/source-index.json) | Source captures, immutable references and exact version records. |
+| [apps/](apps) | Shared web and Personal applications. |
+| [modules/](modules) | Browser modules built separately from their host applications. |
+| [services/](services) | Application gateways, adapters and runtime components. |
+| [docs/services/](docs/services/README.md) | Explanations of each integration and its code entry points. |
+| [operations/](operations/README.md) | Build, migration and recovery programs with their original instructions. |
 
-Independent websites and native apps remain in their own repositories. Twenty and OpenProject are retained historical projects, outside the current active-service navigation; see [the legacy map](https://github.com/CraysWorld/.github/blob/main/docs/legacy-projects.md).
+Some component directories preserve a particular source version. Read the component's README before selecting a build or changing an integration. Exact versions are recorded in the [source catalog](docs/source-index.json).
 
-## Versions, licenses and development status
+## Make a contribution
 
-Source consolidation and integration are in progress. Select the component and source view you need before building; an archived controller is not a general installation command. Original licenses, copyright and NOTICE terms apply per component.
+Choose one component and read its setup instructions. There is no single command that starts every CRAYS application and external service.
 
-[Source and version catalog](docs/source-index.json) · [Component licenses](LICENSING.md) · [License and provenance](docs/license-and-provenance.md) · [Development and releases](docs/development-and-releases.md) · [Organization coverage status](https://github.com/CraysWorld/.github/blob/main/docs/source-and-license-status.md)
+A small starting task is the [Qlo projection-test exercise](CONTRIBUTING.md#a-small-first-test), which uses local sample data. Other useful contributions include accessible interfaces, clearer error messages, integration tests and documentation that explains a real user journey.
+
+[Contributing](CONTRIBUTING.md) · [Development and releases](docs/development-and-releases.md) · [Component licenses](LICENSING.md) · [Source availability](https://github.com/CraysWorld/.github/blob/main/docs/source-and-license-status.md)
