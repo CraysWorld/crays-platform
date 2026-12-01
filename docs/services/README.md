@@ -4,6 +4,8 @@ CRAYS is building software for members, guests and venue operators across commun
 
 This guide is for developers who want to understand the system, inspect an integration or contribute to a specific part. Start with the experience you care about, then follow the implementation and contribution route below.
 
+[Published versions and their source](https://github.com/CraysWorld/.github/blob/main/docs/published-versions.md) connects the current Member and Club assemblies to their exact source records. The implementation links below describe retained components and their individual capture versions.
+
 ## The experiences we connect
 
 **Club and Member** combine public discovery, account access, member views and commerce workflows. The [shared Next.js application](../../apps/web/README.md) contains multilingual pages, API/GraphQL routes, database adapters and business contracts. The [separate Club/Member browser module](../../modules/club-member/README.md) is built independently for its host shell.
