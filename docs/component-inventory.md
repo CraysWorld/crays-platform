@@ -47,9 +47,21 @@ The read-only inventory covered EC2, RDS, ECS and Systems Manager in eu-central-
 | Buzz/Frappe event web, frontend, realtime and worker running on XXL | An Events development stack is directly observed, distinct from the AWS Frappe service family |
 | Original wger, OpenBody, OpenSet and RepDB package/source records | Adopted components exist; source identity and historical install records must be joined to current placement rather than inferred from a container name |
 | Two Amplify apps in Frankfurt, one CodeCommit repository and 25 ECR repositories in Zurich | Hosting, source and image records exist in different AWS services; an image repository is not a current preferred-source GitHub checkpoint |
-| XL observer returned an explicit fixed-command restriction | XL was not fully inventoried. That restriction was preserved; no alternative identity or access path was attempted |
+| XL Member observer returned an explicit fixed-command restriction on 28 November | That observer restriction was preserved. The documented archive access was subsequently located and used on 1 December, as described below |
 
 These observations do not establish database contents, every logical schema, every AWS region/account or the absence of remaining Neon dependencies. A service marked running has not thereby passed login, rights, save/read/reload, booking, payment, privacy or recovery acceptance.
+
+## XL source and service follow-up: 1 December 2026
+
+The original documented archive access permits the bounded read of existing source catalogs. It is separate from the restricted Member-status observer. The follow-up read returned **12 archive catalogs and 23 running containers**; no service, key, permission, database or stored user record was changed.
+
+- **wger** is actually present on XL: the provider and Nginx gateway are running. The provider image is labelled `crays/wger:2.5-c1fca6bdf77d`, and the retained build manifest reports package `wger` version `2.5`. This replaces the earlier placement uncertainty; it does not claim current AWS wger adoption.
+- **OpenBody** has retained installed registry, standard and TypeScript-package directories; the TypeScript manifest reports `@openbody/openbody-ts 0.3.1`, with a separate CRAYS runtime directory.
+- **OpenSet** has retained installed validator `1.1.2`, codegen/types `1.1.1` and a CRAYS validator-runtime directory.
+- Existing **Member/Core APIs, the Club commerce BFF, Nextcloud test services, Caddy, PostgreSQL, Redis and MariaDB** service processes are also present on XL.
+- **PWF, free-exercise-db/video candidates, OpenProgression and Liftosaur** appear in the training source-audit directories. Their presence is recorded as retained source/research; it does not prove installation into the customer journey or identify the unresolved “OpenTrain” name.
+
+The archive catalogs retain code/Git/documentation, web, Chuck, Personal, finance/Club and provider recovery captures dated 9 November. They are historical recovery sources, not a current release choice. Windows migration documentation also identifies a private archived-chat-history file; chat histories are not application sources to publish. A full present-day source-to-GitHub comparison is still broader than this bounded read.
 
 ## Supporting tools that the short product table does not enumerate
 
