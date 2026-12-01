@@ -127,6 +127,8 @@ The integration layer is more than a collection of upstream links. Published sou
 
 These responsibilities live in separate source areas because they have different consumers, build requirements and provider assumptions. The individual READMEs are the authority for selecting a source view.
 
+For a particular running release, start with [published versions and exact source coverage](https://github.com/CraysWorld/.github/blob/main/docs/published-versions.md). The component captures below retain their own versions; their presence does not make them the latest deployed assembly.
+
 ## Code and documentation map
 
 | Location | Responsibility |
