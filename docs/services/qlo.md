@@ -16,7 +16,7 @@ The native Qlo application supplies hospitality data; CRAYS supplies the Core/se
 | [Property-service projection](../../services/qlo-gateway/provider-property-services.mjs) | Projects provider property-service data |
 | [Application provider-read client](../../apps/web/src/lib/clubs/qlo-provider-read-client.ts) | Defines the hotel, room and media contracts consumed by CRAYS |
 
-The read contract includes content authority and media provenance fields. Its captured room type explicitly declares `bookable: false`, no rate/availability and pending channel-manager/payment setup states. Those are part of the current documented source behavior.
+The read contract includes content authority and media provenance fields. Its captured room type explicitly declares `bookable: false`, no rate/availability and pending channel-manager/payment setup states. Those describe this original client snapshot. Later dated-price, quote and checkout sources are tracked in the [published-version map](https://github.com/CraysWorld/.github/blob/main/docs/published-versions.md); the earlier non-bookable projection does not establish their current runtime behavior.
 
 ## Understand the workflow
 
