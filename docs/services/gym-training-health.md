@@ -13,7 +13,7 @@ The wider Gym scope includes classes and bookings, challenges, habits, learning,
 | Component or source | Role in the Gym programme |
 | --- | --- |
 | **CRAYS TRAIN** | Member training profiles, plans, workout sessions, history, progression and trainer proposals. TRAIN has its own data boundary; it is not another sign-in. |
-| **wger** | Adopted source identity `wger-2.5-train`: exercise/media import and food/nutrition integration. Historical provider and gateway installations are documented; current AWS service placement is a separate mapping. |
+| **wger** | Adopted source identity `wger-2.5-train`: exercise/media import and food/nutrition integration. The original provider and Nginx gateway were directly observed running on XL on 1 December 2026; the retained build package reports version2.5. Current AWS adoption is a separate mapping. |
 | **OpenWearables** | Installed wearable/health-data platform. Direct package reads in the running XXL API and frontend both confirm version **0.7.0**. The retained historical source pin is `c79410a1f3f9906b55e1ab436c5bff4a42468d03`; the current inventory confirms API, frontend, worker, beat, Flower, Svix, PostgreSQL and Redis running. |
 | **Apple Health and other wearable connections** | Original device/provider imports and observations. Apple import includes resumable uploads and receipts; a connection card alone does not establish a working import. |
 | **OpenBody** | Adopted exercise-identity/ontology interchange component `@openbody/openbody-ts` 0.3.1, source identity `openbody-registry`. It is not an exercise-video catalogue. |
@@ -42,6 +42,8 @@ A health record shared with a trainer is not automatically available to an emplo
 
 The September master document describes substantial developed Gym software, including isolated import, reporting, privacy and recovery work. Those historical results do not certify the current deployed composition.
 
-The 28 November cross-host check confirms OpenWearables running on XXL, and Gym Core/TRAIN PostgreSQL containers and TLS routes on AWS. The original package/install records also establish wger, OpenBody, OpenSet and RepDB work. Their current AWS adoption must be mapped from those originals; a missing named container on one AWS host does not establish a missing installation. Current authenticated member journeys and media/corpus rights remain separate checks.
+The 28 November cross-host check confirms OpenWearables running on XXL, and Gym Core/TRAIN PostgreSQL containers and TLS routes on AWS. The 1 December XL follow-up directly observed the running wger provider/gateway and retained installed OpenBody0.3.1/OpenSet1.1.2 source/runtime manifests. The original package/install records also establish RepDB work. Their current AWS adoption must be mapped from those originals; a missing named container on one AWS host does not establish a missing installation. Current authenticated member journeys and media/corpus rights remain separate checks.
+
+The original XL audit directories also retain PWF, free-exercise-db/video candidates, OpenProgression and Liftosaur sources. These are comparison/source records, not evidence that all those applications are installed into CRAYS. They do not resolve the distinct OpenTrain name.
 
 [Component inventory and evidence](../component-inventory.md) · [Product vision](../product-vision.md) · [Gym repository](https://github.com/CraysWorld/crays-gym) · [Services](README.md)
