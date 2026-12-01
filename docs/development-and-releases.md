@@ -18,7 +18,9 @@ A source import, successful compile, image existence, HTTP response or screensho
 
 Each artifact record must distinguish source commits, Docker image IDs, registry manifest digests, framework build IDs and configuration revisions. Use the appropriate identity; do not substitute one for another.
 
-The [source index](source-index.json) records the currently preserved gateway bytes and the existing image30 identity. The corresponding Git tag/commit and capture receipt identify this source snapshot. It is not a statement that a container has started, that a production site has switched over or that a customer journey passed.
+[Published versions](https://github.com/CraysWorld/.github/blob/main/docs/published-versions.md) identifies the observed Member and Club releases. Its source-coverage map links those assemblies to exact original files and records missing references. Use that map to choose current release inputs; the older source snapshots in this repository keep their own version scope.
+
+The [source index](source-index.json) records the preserved gateway bytes and the existing image30 identity. The corresponding Git tag/commit and capture receipt identify this source snapshot. It is not a statement that a container has started, that a production site has switched over or that a customer journey passed.
 
 ## Changes and contributions
 
